@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+          content="AC signal analysis using Fast Fourier Transform and MATLAB by Raka Dian Kurniawan and team at Universitas Negeri Surabaya.">
+
+    <meta name="theme-color" content="#115E67">
+
+    <title>
+        AC Signal Analysis Using FFT | RDK Engineering Portfolio
+    </title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="../../assets/images/backgrounds/favicon.svg">
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS & JAVASCRIPT -->
+
+    <link rel="stylesheet"
+          href="../../assets/css/style.css">
+
+    <script defer
+            src="../../assets/js/config.js"></script>
+
+    <script defer
+            src="../../assets/js/script.js"></script>
+
+</head>
+
+
+<body data-root="../../" id="top">
+
+    <a class="skip-link" href="#main-content">
+        Skip to content
+    </a>
+
+
+    <!-- =====================================
+         01. NAVIGATION BAR
+    ====================================== -->
+
+    <header class="site-header">
+
+        <div class="container navbar">
+
+            <a class="brand"
+               href="../../index.html#home"
+               aria-label="RDK homepage">
+
+                RDK<span class="brand-mark">.</span>
+
+            </a>
+
+            <nav class="main-navigation"
+                 id="main-navigation"
+                 aria-label="Main navigation">
+
+                <a class="nav-link"
+                   href="../../index.html#home">
+                    Home
+                </a>
+
+                <a class="nav-link"
+                   href="../../index.html#about">
+                    About
+                </a>
+
+                <a class="nav-link"
+                   href="../../index.html#experience">
+                    Experience
+                </a>
+
+                <a class="nav-link"
+                   href="../../index.html#organization">
+                    Organization
+                </a>
+
+                <a class="nav-link active"
+                   href="../../index.html#projects">
+                    Projects
+                </a>
+
+                <a class="nav-link"
+                   href="../../index.html#articles">
+                    Articles
+                </a>
+
+                <a class="nav-link"
+                   href="../../index.html#contact">
+                    Contact
+                </a>
+
+            </nav>
+
+            <a class="btn btn-primary btn-cv"
+               data-cv=""
+               href="../../assets/documents/CV-Raka.pdf"
+               download>
+
+                <svg class="icon"
+                     aria-hidden="true"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+
+                </svg>
+
+                Download CV
+
+            </a>
+
+            <button type="button"
+                    class="menu-toggle"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="main-navigation">
+
+                <svg class="icon"
+                     aria-hidden="true"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round">
+
+                    <path d="M3 6h18M3 12h18M3 18h18"/>
+
+                </svg>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main id="main-content">
+
+
+        <!-- =====================================
+             02. PROJECT HEADER
+        ====================================== -->
+
+        <section class="detail-head">
+
+            <div class="container">
+
+                <div class="breadcrumb">
+
+                    <a href="../../index.html">
+                        Home
+                    </a>
+
+                    /
+
+                    <a href="../../index.html#projects">
+                        Projects
+                    </a>
+
+                    /
+
+                    <span>FFT Analysis</span>
+
+                </div>
+
+
+                <div class="detail-title-row">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            ACADEMIC PROJECT
+                        </p>
+
+                        <h1>
+                            AC Signal Analysis Using
+                            Fast Fourier Transform
+                        </h1>
+
+                        <p class="meta">
+                            Signals and Systems ·
+                            Group Academic Project · 2026
+                        </p>
+
+                        <ul class="tags">
+
+                            <li>MATLAB</li>
+
+                            <li>FFT</li>
+
+                            <li>Signal Processing</li>
+
+                            <li>CSV Dataset</li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- PROJECT ACTIONS -->
+
+                    <div class="actions">
+
+                        <a class="btn btn-primary"
+                           href="../../assets/documents/fft/SSP.mlx"
+                           download="SSP.mlx">
+
+                            <svg class="icon"
+                                 aria-hidden="true"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+
+                                <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-16-4 20"/>
+
+                            </svg>
+
+                            MATLAB Code
+
+                        </a>
+
+                        <a class="btn btn-outline"
+                           href="../../assets/documents/fft/Kel%201%20(1).csv"
+                           download="Kel 1 (1).csv">
+
+                            <svg class="icon"
+                                 aria-hidden="true"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+
+                                <ellipse cx="12"
+                                         cy="5"
+                                         rx="8"
+                                         ry="3"/>
+
+                                <path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/>
+
+                            </svg>
+
+                            Dataset
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <div class="container detail-body">
+
+
+            <!-- =====================================
+                 03. PROJECT OVERVIEW
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Project Overview</h2>
+
+                <p>
+
+                    This academic project was developed as
+                    a final assessment for the Signals and
+                    Systems course in the Electrical
+                    Engineering undergraduate program at
+                    Universitas Negeri Surabaya.
+
+                </p>
+
+                <p>
+
+                    The project investigates the characteristics
+                    of normal and disturbed AC current signals
+                    using Fast Fourier Transform (FFT).
+                    Two current signals, Current 1 and Current 2,
+                    were imported from a CSV dataset and
+                    analyzed using MATLAB in both the time
+                    and frequency domains.
+
+                </p>
+
+                <p>
+
+                    The analysis focuses on identifying the
+                    dominant frequency, observing transient
+                    disturbances, and evaluating additional
+                    spectral components in electrical signals.
+
+                </p>
+
+            </section>
+
+
+            <!-- =====================================
+                 04. PROJECT INFORMATION
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Project Information</h2>
+
+                <dl class="data-list">
+
+                    <dt>Institution</dt>
+
+                    <dd>Universitas Negeri Surabaya</dd>
+
+                    <dt>Study Program</dt>
+
+                    <dd>Electrical Engineering</dd>
+
+                    <dt>Course</dt>
+
+                    <dd>Signals and Systems</dd>
+
+                    <dt>Project Type</dt>
+
+                    <dd>Group Academic Project</dd>
+
+                    <dt>Year</dt>
+
+                    <dd>2026</dd>
+
+                    <dt>Software</dt>
+
+                    <dd>MATLAB</dd>
+
+                    <dt>Analysis Method</dt>
+
+                    <dd>Fast Fourier Transform (FFT)</dd>
+
+                    <dt>Application Area</dt>
+
+                    <dd>
+                        Digital Signal Processing
+                        and Power Quality Analysis
+                    </dd>
+
+                </dl>
+
+            </section>
+
+
+            <!-- =====================================
+                 05. PROJECT OBJECTIVES
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Project Objectives</h2>
+
+                <ul class="bullets">
+
+                    <li>
+                        Analyze AC current signals in
+                        the time and frequency domains.
+                    </li>
+
+                    <li>
+                        Determine the sampling frequency,
+                        frequency resolution, and dominant
+                        frequency of the dataset.
+                    </li>
+
+                    <li>
+                        Compare the characteristics of
+                        normal and disturbed current signals.
+                    </li>
+
+                    <li>
+                        Identify transient disturbances
+                        and additional spectral components.
+                    </li>
+
+                    <li>
+                        Demonstrate the application of FFT
+                        in electrical signal analysis.
+                    </li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- =====================================
+                 06. TOOLS & TECHNOLOGIES
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Tools &amp; Technologies</h2>
+
+                <ul class="tags">
+
+                    <li>MATLAB</li>
+
+                    <li>MATLAB Live Script</li>
+
+                    <li>CSV Data Processing</li>
+
+                    <li>Fast Fourier Transform</li>
+
+                    <li>Hann Window</li>
+
+                    <li>Frequency Spectrum Analysis</li>
+
+                    <li>Data Visualization</li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- =====================================
+                 07. METHODOLOGY
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Methodology</h2>
+
+                <ol class="bullets">
+
+                    <li>
+
+                        <strong>CSV Data Import</strong>
+
+                        <p>
+                            Import the dataset into MATLAB
+                            using the readtable function and
+                            separate the Time, Current 1,
+                            and Current 2 variables.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>Sampling Frequency Calculation</strong>
+
+                        <p>
+                            Determine the sampling frequency
+                            from the average time interval
+                            between consecutive samples.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>Time-Domain Visualization</strong>
+
+                        <p>
+                            Plot both current signals against
+                            time to observe their waveform
+                            characteristics and transient behavior.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>DC Component Removal</strong>
+
+                        <p>
+                            Subtract the mean value of each
+                            current signal before conducting
+                            frequency-domain analysis.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>Hann Window Application</strong>
+
+                        <p>
+                            Apply a Hann window to reduce
+                            spectral leakage caused by the
+                            finite observation duration.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>Fast Fourier Transform</strong>
+
+                        <p>
+                            Transform each signal into the
+                            frequency domain and calculate
+                            its single-sided magnitude spectrum.
+                        </p>
+
+                    </li>
+
+                    <li>
+
+                        <strong>Frequency Spectrum Analysis</strong>
+
+                        <p>
+                            Identify the dominant frequency
+                            and compare the spectral characteristics
+                            of Current 1 and Current 2.
+                        </p>
+
+                    </li>
+
+                </ol>
+
+            </section>
+
+
+            <!-- =====================================
+                 08. TECHNICAL PARAMETERS
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Technical Parameters</h2>
+
+                <p>
+
+                    The following parameters describe the
+                    dataset and FFT analysis configuration.
+
+                </p>
+
+                <dl class="data-list">
+
+                    <dt>Number of Samples</dt>
+
+                    <dd>5,000 samples</dd>
+
+                    <dt>Sampling Interval</dt>
+
+                    <dd>0.0003 s</dd>
+
+                    <dt>Sampling Frequency</dt>
+
+                    <dd>3,333.33 Hz</dd>
+
+                    <dt>FFT Record Duration (N × Ts)</dt>
+
+                    <dd>1.5 s</dd>
+
+                    <dt>Frequency Resolution</dt>
+
+                    <dd>0.6667 Hz</dd>
+
+                    <dt>Nyquist Frequency</dt>
+
+                    <dd>1,666.67 Hz</dd>
+
+                    <dt>Dominant Frequency</dt>
+
+                    <dd>53.33 Hz</dd>
+
+                    <dt>Signal Period</dt>
+
+                    <dd>18.75 ms</dd>
+
+                    <dt>Frequency Display Range</dt>
+
+                    <dd>0–500 Hz</dd>
+
+                    <dt>Window Function</dt>
+
+                    <dd>Hann Window</dd>
+
+                    <dt>Transformation Method</dt>
+
+                    <dd>Fast Fourier Transform</dd>
+
+                </dl>
+
+            </section>
+
+
+            <!-- =====================================
+                 09. TIME DOMAIN ANALYSIS
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Time Domain Analysis</h2>
+
+                <p>
+
+                    The time-domain visualization compares
+                    the current waveforms before applying
+                    the Fast Fourier Transform.
+
+                </p>
+
+
+                <!-- ORIGINAL MATLAB GRAPH -->
+
+                <figure class="detail-figure">
+
+                    <a href="../../assets/images/projects/fft/time-domain.png"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <img
+                            src="../../assets/images/projects/fft/time-domain.png"
+                            alt="Original MATLAB time-domain graphs of Current 1 and Current 2"
+                            loading="lazy">
+
+                    </a>
+
+                    <figcaption>
+
+                        Figure 1. Original MATLAB time-domain
+                        visualization of Current 1 and Current 2.
+
+                    </figcaption>
+
+                </figure>
+
+
+                <h3>Current 1 — Normal Signal</h3>
+
+                <p>
+
+                    Current 1 exhibits a relatively stable
+                    periodic waveform throughout the observation
+                    interval. The current varies approximately
+                    between −1.32 A and 11.21 A, with a
+                    visible DC offset.
+
+                </p>
+
+
+                <h3>Current 2 — Disturbed Signal</h3>
+
+                <p>
+
+                    Current 2 exhibits a pronounced transient
+                    disturbance at approximately 0.1 seconds,
+                    followed by a damped response and relatively
+                    stable periodic oscillation.
+
+                    The recorded current reaches approximately
+                    26.83 A at its maximum and −9.85 A
+                    at its minimum.
+
+                </p>
+
+            </section>
+
+
+            <!-- =====================================
+                 10. FREQUENCY DOMAIN ANALYSIS
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Frequency Domain Analysis</h2>
+
+                <p>
+
+                    Fast Fourier Transform was applied after
+                    DC component removal and Hann windowing
+                    to identify the frequency components
+                    of both current signals.
+
+                </p>
+
+
+                <!-- ORIGINAL MATLAB GRAPH -->
+
+                <figure class="detail-figure">
+
+                    <a href="../../assets/images/projects/fft/frequency-domain.png"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <img
+                            src="../../assets/images/projects/fft/frequency-domain.png"
+                            alt="Original MATLAB FFT frequency spectrum of Current 1 and Current 2"
+                            loading="lazy">
+
+                    </a>
+
+                    <figcaption>
+
+                        Figure 2. Original MATLAB frequency-domain
+                        visualization of Current 1 and Current 2.
+
+                    </figcaption>
+
+                </figure>
+
+
+                <h3>Dominant Frequency</h3>
+
+                <p>
+
+                    Both signals exhibit a dominant frequency
+                    of approximately 53.33 Hz. This indicates
+                    that the primary periodic component remains
+                    consistent despite the transient disturbance
+                    observed in Current 2.
+
+                </p>
+
+
+                <h3>Additional Spectral Components</h3>
+
+                <p>
+
+                    Small spectral components are present near
+                    160 Hz and 266.67 Hz, corresponding to the
+                    third and fifth multiples of the dominant
+                    frequency.
+
+                    These components are observable in both
+                    signals, although their magnitudes are
+                    considerably lower than the dominant peak.
+
+                </p>
+
+
+                <h3>Magnitude Comparison</h3>
+
+                <dl class="data-list">
+
+                    <dt>Current 1 — Dominant Frequency</dt>
+
+                    <dd>53.33 Hz</dd>
+
+                    <dt>Current 1 — FFT Peak Magnitude</dt>
+
+                    <dd>3.1168</dd>
+
+                    <dt>Current 2 — Dominant Frequency</dt>
+
+                    <dd>53.33 Hz</dd>
+
+                    <dt>Current 2 — FFT Peak Magnitude</dt>
+
+                    <dd>3.7337</dd>
+
+                </dl>
+
+                <p class="muted">
+
+                    The FFT peak magnitudes were independently
+                    recalculated from the original CSV dataset
+                    using the same normalization and symmetric
+                    Hann window as the MATLAB program.
+
+                    No coherent-gain correction was applied.
+                    Therefore, these values represent the
+                    windowed FFT magnitudes rather than
+                    calibrated physical peak amplitudes.
+
+                </p>
+
+            </section>
+
+
+            <!-- =====================================
+                 11. KEY FINDINGS
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Key Findings</h2>
+
+                <ul class="bullets">
+
+                    <li>
+
+                        Both current signals have the same
+                        dominant frequency of approximately
+                        53.33 Hz.
+
+                    </li>
+
+                    <li>
+
+                        Current 1 exhibits relatively stable
+                        periodic behavior throughout the
+                        observation interval.
+
+                    </li>
+
+                    <li>
+
+                        Current 2 exhibits a significant
+                        transient disturbance followed by
+                        damped oscillation.
+
+                    </li>
+
+                    <li>
+
+                        Smaller spectral components are
+                        identifiable near 160 Hz and
+                        266.67 Hz in both signals.
+
+                    </li>
+
+                    <li>
+
+                        FFT provides complementary information
+                        to time-domain visualization by revealing
+                        the frequency content of electrical
+                        current signals.
+
+                    </li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- =====================================
+                 12. ENGINEERING APPLICATION
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Engineering Application</h2>
+
+                <p>
+
+                    Frequency-domain analysis is relevant
+                    to electrical engineering applications
+                    such as power quality assessment,
+                    harmonic identification, electrical
+                    equipment monitoring, filter design,
+                    and digital signal processing.
+
+                </p>
+
+                <p>
+
+                    This project demonstrates how MATLAB
+                    and FFT can be used to process electrical
+                    signal datasets and interpret waveform
+                    and frequency-spectrum characteristics.
+
+                </p>
+
+            </section>
+
+
+            <!-- =====================================
+                 13. PROJECT TEAM
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Project Team</h2>
+
+                <p class="meta">
+
+                    Group 1 · Signals and Systems · 2026
+
+                </p>
+
+                <ul class="bullets">
+
+                    <li>Muhammad Naufal</li>
+
+                    <li>
+                        <strong>Raka Dian Kurniawan</strong>
+                    </li>
+
+                    <li>Fadhil Hasan</li>
+
+                    <li>Ignatius Noel</li>
+
+                </ul>
+
+                <p class="muted">
+
+                    Electrical Engineering Undergraduate
+                    Program, Faculty of Engineering,
+                    Universitas Negeri Surabaya.
+
+                </p>
+
+            </section>
+
+
+            <!-- =====================================
+                14. PROJECT RESOURCES
+            ====================================== -->
+
+            <section class="detail-block fft-resources">
+
+                <h2>Project Resources</h2>
+
+                <p>
+                    Access the original MATLAB source code,
+                    AC signal dataset, and visualization results
+                    used in this engineering project.
+                </p>
+
+                <div class="resource-grid">
+
+                    <!-- MATLAB SOURCE CODE -->
+
+                    <article class="resource-card">
+
+                        <div class="card-icon">
+
+                    <svg class="icon"
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+
+                        <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-16-4 20"/>
+
+                    </svg>
+
+                </div>
+
+                <h3>MATLAB Live Script</h3>
+
+                <p>
+                    Original MATLAB Live Script containing
+                    CSV data processing, time-domain plotting,
+                    DC component removal, Hann windowing,
+                    and FFT analysis.
+                </p>
+
+                <ul class="tags">
+                    <li>MATLAB</li>
+                    <li>MLX File</li>
+                    <li>Source Code</li>
+                </ul>
+
+                <div class="actions">
+
+                    <a class="btn btn-primary"
+                    href="../../assets/documents/fft/SSP.mlx"
+                    download="SSP.mlx">
+
+                        Download MATLAB Code
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- AC SIGNAL DATASET -->
+
+            <article class="resource-card">
+
+                <div class="card-icon">
+
+                    <svg class="icon"
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+
+                        <ellipse cx="12" cy="5" rx="8" ry="3"/>
+
+                        <path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/>
+
+                    </svg>
+
+                </div>
+
+                <h3>AC Signal Dataset</h3>
+
+                <p>
+                    Original CSV dataset containing 5,000
+                    samples of Time, Current 1, and Current 2,
+                    used for comparative AC signal analysis.
+                </p>
+
+                <ul class="tags">
+                    <li>CSV File</li>
+                    <li>5,000 Samples</li>
+                    <li>Current Signals</li>
+                </ul>
+
+                <div class="actions">
+
+                    <a class="btn btn-outline"
+                    href="../../assets/documents/fft/Kel%201%20(1).csv"
+                    download="Kel 1 (1).csv">
+
+                        Download Dataset
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- MATLAB VISUALIZATION -->
+
+            <article class="resource-card full-width">
+
+                <div class="card-icon">
+
+                    <svg class="icon"
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+
+                        <path d="M3 3v18h18"/>
+
+                        <path d="m5 12 4-5 4 9 4-8 4 4"/>
+
+                    </svg>
+
+                </div>
+
+                <h3>MATLAB Visualization</h3>
+
+                <p>
+                    Original time-domain and frequency-domain
+                    graphs comparing normal and disturbed
+                    AC current signals.
+                </p>
+
+                <ul class="tags">
+                    <li>Time Domain</li>
+                    <li>Frequency Domain</li>
+                    <li>PNG Images</li>
+                </ul>
+
+                <div class="actions">
+
+                    <a class="btn btn-outline"
+                    href="../../assets/images/projects/fft/time-domain.png"
+                    download="time-domain.png">
+
+                        Download Time Domain Graph
+
+                    </a>
+
+                    <a class="btn btn-outline"
+                    href="../../assets/images/projects/fft/frequency-domain.png"
+                    download="frequency-domain.png">
+
+                        Download Frequency Domain Graph
+
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- REPRODUCTION NOTE -->
+
+        <div class="resource-note">
+
+            <strong>Reproducing the Analysis</strong>
+
+            <p>
+                Place SSP.mlx and Kel 1 (1).csv in the same
+                MATLAB working directory before running
+                the program.
+            </p>
+
+        </div>
+
+    </section>
+
+
+            <!-- =====================================
+                 15. BACK TO PORTFOLIO
+            ====================================== -->
+
+            <div class="detail-end">
+
+                <a class="btn btn-outline"
+                   href="../../index.html#projects">
+
+                    <svg class="icon"
+                         aria-hidden="true"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.7"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M19 12H5m6 6-6-6 6-6"/>
+
+                    </svg>
+
+                    Back to Portfolio
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================
+         16. FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <a class="brand footer-logo"
+               href="../../index.html#home">
+
+                RDK<span>.</span>
+
+            </a>
+
+            <div class="footer-identity">
+
+                <strong>
+                    Raka Dian Kurniawan
+                </strong>
+
+                <span>
+                    Electrical Engineering Undergraduate · UNESA
+                </span>
+
+            </div>
+
+            <nav aria-label="Footer navigation">
+
+                <a href="../../index.html#home">
+                    Home
+                </a>
+
+                <a href="../../index.html#projects">
+                    Projects
+                </a>
+
+                <a href="../../index.html#articles">
+                    Articles
+                </a>
+
+                <a href="../../index.html#contact">
+                    Contact
+                </a>
+
+            </nav>
+
+            <a class="top-link"
+               href="#top"
+               aria-label="Back to top">
+
+                <svg class="icon"
+                     aria-hidden="true"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M12 20V4m-6 6 6-6 6 6"/>
+
+                </svg>
+
+            </a>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            &copy;
+            <span id="current-year">2026</span>
+
+            Raka Dian Kurniawan.
+            Personal Engineering Portfolio.
+
+        </div>
+
+    </footer>
+
+    <div class="notice"
+         id="notice"
+         role="status"
+         hidden>
+    </div>
+
+</body>
+
+</html>

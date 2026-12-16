@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Personal engineering portfolio of Raka Dian Kurniawan, Electrical Engineering undergraduate at Universitas Negeri Surabaya." name="description"/>
+  <meta content="#115e67" name="theme-color"/>
+  <title>
+   SAIDI &amp; SAIFI Reliability Simulation | RDK Engineering Portfolio
+  </title>
+  <link href="../../assets/images/backgrounds/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="../../assets/css/style.css" rel="stylesheet"/>
+  <script defer="" src="../../assets/js/config.js">
+  </script>
+  <script defer="" src="../../assets/js/script.js">
+  </script>
+  <style>
+   /* SAIDI & SAIFI: full-width application documentation */
+   #application-documentation {
+       display: block;
+       width: 100%;
+       min-width: 0;
+       margin-top: 40px;
+       margin-bottom: 40px;
+   }
+   #application-documentation > p { margin-top: 12px; line-height: 1.7; }
+   #application-documentation .saidi-screenshot-gallery {
+       display: grid;
+       grid-template-columns: minmax(0, 1fr);
+       gap: 28px;
+       margin-top: 24px;
+   }
+   #application-documentation .saidi-screenshot {
+       display: block;
+       min-width: 0;
+       width: 100%;
+       margin: 0;
+       padding: 0;
+       background: #fff;
+       border: 1px solid #e2e8ec;
+       border-radius: 10px;
+       overflow: hidden;
+       box-shadow: 0 2px 8px rgba(15, 23, 42, .025);
+   }
+   #application-documentation .saidi-screenshot h3 {
+       padding: 20px 24px;
+       font-family: Manrope, sans-serif;
+       font-size: 20px;
+       font-weight: 750;
+       line-height: 1.4;
+       color: #0f172a;
+       margin: 0;
+   }
+   #application-documentation .saidi-screenshot a {
+       display: block;
+       background: #181818;
+       cursor: zoom-in;
+   }
+   #application-documentation .saidi-screenshot img {
+       display: block;
+       width: 100%;
+       height: auto;
+       max-height: none;
+       aspect-ratio: auto;
+       object-fit: contain;
+   }
+   #application-documentation .saidi-screenshot figcaption {
+       display: block;
+       padding: 18px 24px;
+       margin: 0;
+       font-family: Inter, sans-serif;
+       font-size: 14px;
+       font-weight: 400;
+       line-height: 1.7;
+       color: #64748b;
+   }
+   #application-documentation .saidi-disclaimer { margin-top: 18px; }
+   @media (max-width: 600px) {
+       #application-documentation { margin-block: 28px; }
+       #application-documentation .saidi-screenshot-gallery { gap: 20px; }
+       #application-documentation .saidi-screenshot h3 { padding: 16px; font-size: 17px; }
+       #application-documentation .saidi-screenshot figcaption { padding: 14px 16px; font-size: 13px; }
+   }
+  </style>
+ </head>
+ <body data-root="../../" id="top">
+  <a class="skip-link" href="#main-content">
+   Skip to content
+  </a>
+  <header class="site-header">
+   <div class="container navbar">
+    <a aria-label="RDK homepage" class="brand" href="../../index.html#home">
+     RDK
+     <span class="brand-mark">
+      .
+     </span>
+    </a>
+    <nav aria-label="Main navigation" class="main-navigation" id="main-navigation">
+     <a class="nav-link" href="../../index.html#home">
+      Home
+     </a>
+     <a class="nav-link" href="../../index.html#about">
+      About
+     </a>
+     <a class="nav-link" href="../../index.html#experience">
+      Experience
+     </a>
+     <a class="nav-link" href="../../index.html#organization">
+      Organization
+     </a>
+     <a class="nav-link active" href="../../index.html#projects">
+      Projects
+     </a>
+     <a class="nav-link" href="../../index.html#articles">
+      Articles
+     </a>
+     <a class="nav-link" href="../../index.html#contact">
+      Contact
+     </a>
+    </nav>
+    <a class="btn btn-primary btn-cv" data-cv="" download="" href="../../assets/documents/CV-Raka.pdf">
+     <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+      <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4">
+      </path>
+     </svg>
+     Download CV
+    </a>
+    <button aria-controls="main-navigation" aria-expanded="false" aria-label="Open menu" class="menu-toggle">
+     <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+      <path d="M3 6h18M3 12h18M3 18h18">
+      </path>
+     </svg>
+    </button>
+   </div>
+  </header>
+  <main id="main-content">
+   <section class="detail-head">
+    <div class="container">
+     <div class="breadcrumb">
+      <a href="../../index.html">
+       Home
+      </a>
+      /
+      <a href="../../index.html#projects">
+       Projects
+      </a>
+      /
+      <span>
+       SAIDI &amp; SAIFI Reliability Simulation
+      </span>
+     </div>
+     <div class="detail-title-row">
+      <div>
+       <p class="eyebrow">
+        INTERNSHIP PROJECT
+       </p>
+       <h1>
+        SAIDI &amp; SAIFI Reliability Simulation
+       </h1>
+       <p class="meta">
+        PT PLN (Persero) UP3 Pondok Gede · June – August 2026 · Published Prototype
+       </p>
+      </div>
+      <div class="actions">
+       <a class="btn btn-primary" href="https://simulasi-saidi-saifi.streamlit.app" rel="noopener noreferrer" target="_blank">
+        Live Demo
+        <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+         <path d="M13 5h6v6m0-6-9 9m8-1v6H5V6h6">
+         </path>
+        </svg>
+       </a>
+       <a class="btn btn-outline" href="https://github.com/Rakad1/simulasi-saidi-saifi" rel="noopener noreferrer" target="_blank">
+        Source Code
+        <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+         <path d="M9 19c-4 1-4-2-6-2m12 5v-4a3 3 0 0 0-1-2c4-.5 6-2 6-6a5 5 0 0 0-1-4 5 5 0 0 0 0-4s-2 0-4 2a12 12 0 0 0-6 0C7 2 5 2 5 2a5 5 0 0 0 0 4 5 5 0 0 0-1 4c0 4 2 5.5 6 6a3 3 0 0 0-1 2v4">
+         </path>
+        </svg>
+       </a>
+      </div>
+     </div>
+    </div>
+   </section>
+   <div class="container detail-body">
+    <aside class="overview">
+     <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+      <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20ZM12 10v7m0-10v.5">
+      </path>
+     </svg>
+     <div>
+      <strong>
+       Overview
+      </strong>
+      <p>
+       A web-based prototype for simulating and analyzing electrical distribution network reliability using SAIDI and SAIFI.
+      </p>
+     </div>
+    </aside>
+    <div class="detail-split">
+     <div>
+      <section class="detail-block">
+       <h2>
+        Project Background
+       </h2>
+       <p>
+        Developed during an internship at PT PLN (Persero) UP3 Pondok Gede as a practical simulation and learning tool for understanding electrical distribution reliability.
+       </p>
+      </section>
+      <section class="detail-block">
+       <h2>
+        Project Objectives
+       </h2>
+       <ul class="bullets">
+        <li>
+         Calculate SAIDI and SAIFI from outage data.
+        </li>
+        <li>
+         Evaluate substation priority and outage contributions.
+        </li>
+        <li>
+         Visualize simulation results and GIS-based mapping.
+        </li>
+       </ul>
+      </section>
+      <section class="detail-block">
+       <h2>
+        Tools &amp; Technologies
+       </h2>
+       <ul class="tags">
+        <li>
+         Python
+        </li>
+        <li>
+         Streamlit
+        </li>
+        <li>
+         GIS
+        </li>
+       </ul>
+      </section>
+     </div>
+     <figure class="detail-figure">
+      <a href="../../assets/images/projects/saidi-saifi-dashboard.png" rel="noopener" target="_blank">
+       <img alt="Actual application screenshot showing simulation results." loading="lazy" src="../../assets/images/projects/saidi-saifi-dashboard.png"/>
+      </a>
+      <figcaption>
+       Actual application screenshot showing simulation results.
+      </figcaption>
+     </figure>
+    </div>
+    <section class="detail-block">
+     <h2>
+      System Workflow
+     </h2>
+     <ol class="workflow">
+      <li>
+       <span>
+        01
+       </span>
+       Outage data input
+      </li>
+      <li>
+       <span>
+        02
+       </span>
+       Reliability calculation
+      </li>
+      <li>
+       <span>
+        03
+       </span>
+       Target evaluation
+      </li>
+      <li>
+       <span>
+        04
+       </span>
+       Substation priority
+      </li>
+      <li>
+       <span>
+        05
+       </span>
+       Data visualization
+      </li>
+      <li>
+       <span>
+        06
+       </span>
+       GIS mapping
+      </li>
+      <li>
+       <span>
+        07
+       </span>
+       Analysis output
+      </li>
+     </ol>
+    </section>
+    <div class="detail-lower">
+     <div>
+      <section class="detail-block">
+       <h2>
+        Key Features
+       </h2>
+       <div class="feature-grid">
+        <article>
+         <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+          <path d="M5 2h14v20H5zm3 4h8m-8 6h2m4 0h2m-8 4h2m4 0h2">
+          </path>
+         </svg>
+         <div>
+          <h3>
+           Reliability Calculation
+          </h3>
+          <p>
+           Calculation of SAIDI and SAIFI indices.
+          </p>
+         </div>
+        </article>
+        <article>
+         <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+          <path d="M3 6a9 3 0 0 0 18 0 9 3 0 0 0-18 0Zm0 0v12a9 3 0 0 0 18 0V6M3 12a9 3 0 0 0 18 0">
+          </path>
+         </svg>
+         <div>
+          <h3>
+           Dynamic Data Input
+          </h3>
+          <p>
+           Customer counts, substation counts, affected customers and outage duration.
+          </p>
+         </div>
+        </article>
+        <article>
+         <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+          <path d="M9 5h12M9 12h12M9 19h12M3 5h2M3 12h2M3 19h2">
+          </path>
+         </svg>
+         <div>
+          <h3>
+           Substation Priority
+          </h3>
+          <p>
+           Ranking and evaluation of substation contributions.
+          </p>
+         </div>
+        </article>
+        <article>
+         <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+          <path d="M3 3v18h18M6 16l5-6 4 3 6-8">
+          </path>
+         </svg>
+         <div>
+          <h3>
+           Data Visualization
+          </h3>
+          <p>
+           Charts of calculation results and outage contributions.
+          </p>
+         </div>
+        </article>
+        <article>
+         <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+          <path d="M20 9c0 6-8 13-8 13S4 15 4 9a8 8 0 1 1 16 0ZM12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6">
+          </path>
+         </svg>
+         <div>
+          <h3>
+           GIS Mapping
+          </h3>
+          <p>
+           Substation mapping by priority category.
+          </p>
+         </div>
+        </article>
+        <article>
+         <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+          <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z">
+          </path>
+         </svg>
+         <div>
+          <h3>
+           Target Evaluation
+          </h3>
+          <p>
+           Comparison with optional user-defined targets.
+          </p>
+         </div>
+        </article>
+       </div>
+      </section>
+
+     </div>
+     <aside>
+      <section class="detail-block">
+       <h2>
+        Project Impact
+       </h2>
+       <div class="impact">
+        <p>
+         Serves as a simulation and learning medium for internship participants conducting distribution network reliability analysis. This is the non-financial benefit described in the internship statement; it is not a claim of production adoption or measured cost savings.
+        </p>
+       </div>
+      </section>
+      <section class="detail-block">
+       <h2>
+
+        Project Resources
+       </h2>
+       <div class="resource-list">
+        <a class="resource" href="https://simulasi-saidi-saifi.streamlit.app" rel="noopener noreferrer" target="_blank">
+         Live Web Application
+         <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+          <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20ZM2 12h20M12 2a17 17 0 0 1 0 20 17 17 0 0 1 0-20">
+          </path>
+         </svg>
+        </a>
+        <a class="resource" href="https://github.com/Rakad1/simulasi-saidi-saifi" rel="noopener noreferrer" target="_blank">
+         GitHub Repository
+         <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+          <path d="M9 19c-4 1-4-2-6-2m12 5v-4a3 3 0 0 0-1-2c4-.5 6-2 6-6a5 5 0 0 0-1-4 5 5 0 0 0 0-4s-2 0-4 2a12 12 0 0 0-6 0C7 2 5 2 5 2a5 5 0 0 0 0 4 5 5 0 0 0-1 4c0 4 2 5.5 6 6a3 3 0 0 0-1 2v4">
+          </path>
+         </svg>
+        </a>
+        <a class="resource" href="https://www.kompasiana.com/097_rakadiankurniawan9205/6a8db27f34777c1a2b63b2f8/mahasiswa-unesa-kembangkan-simulasi-saidi-saifi-di-pln-up3-pondok-gede" rel="noopener noreferrer" target="_blank">
+         Kompasiana Article
+         <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+          <path d="M13 5h6v6m0-6-9 9m8-1v6H5V6h6">
+          </path>
+         </svg>
+        </a>
+       </div>
+      </section>
+      <section class="detail-block">
+       <h2>
+        Supporting Documentation
+       </h2>
+       <p class="small muted">
+        Internship implementation statement dated 28 August 2026. Original document is not distributed here to protect personal and institutional information.
+       </p>
+      </section>
+     </aside>
+    </div>
+    <!-- Application documentation: full-width, outside detail-lower and aside -->
+    <section class="detail-block saidi-documentation" id="application-documentation">
+
+            <h2>Application Documentation</h2>
+
+            <p>
+                Actual application screenshots demonstrating
+                the simulation workflow, reliability analysis,
+                data visualization, and GIS-based mapping.
+            </p>
+
+            <div class="saidi-screenshot-gallery">
+
+                <!-- 01. DATA INPUT -->
+
+                <figure class="saidi-screenshot">
+
+                    <h3>01. System Configuration &amp; Data Input</h3>
+
+                    <a href="../../assets/images/projects/saidi-saifi-input.png"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        <img
+                            src="../../assets/images/projects/saidi-saifi-input.png"
+                            alt="System configuration and outage data input"
+                            loading="lazy">
+
+                    </a>
+
+                    <figcaption>
+                        Configuration of total customers, simulated
+                        substations, affected customers, outage duration,
+                        and optional reliability targets.
+                    </figcaption>
+
+                </figure>
+
+
+                <!-- 02. SIMULATION RESULTS -->
+
+                <figure class="saidi-screenshot">
+
+                    <h3>02. SAIDI &amp; SAIFI Simulation Results</h3>
+
+                    <a href="../../assets/images/projects/saidi-saifi-dashboard.png"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        <img
+                            src="../../assets/images/projects/saidi-saifi-dashboard.png"
+                            alt="SAIDI and SAIFI simulation results"
+                            loading="lazy">
+
+                    </a>
+
+                    <figcaption>
+                        Calculated SAIDI and SAIFI indices,
+                        affected customers, and substation
+                        priority evaluation.
+                    </figcaption>
+
+                </figure>
+
+
+                <!-- 03. DATA VISUALIZATION -->
+
+                <figure class="saidi-screenshot">
+
+                    <h3>03. Data Visualization</h3>
+
+                    <a href="../../assets/images/projects/saidi-saifi-visualization.png"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        <img
+                            src="../../assets/images/projects/saidi-saifi-visualization.png"
+                            alt="Reliability simulation data visualization"
+                            loading="lazy">
+
+                    </a>
+
+                    <figcaption>
+                        Interactive visualization of outage duration,
+                        affected customers, SAIDI and SAIFI contributions,
+                        and substation priority ranking.
+                    </figcaption>
+
+                </figure>
+
+
+                <!-- 04. GIS MAPPING -->
+
+                <figure class="saidi-screenshot">
+
+                    <h3>04. GIS-Based Substation Mapping</h3>
+
+                    <a href="../../assets/images/projects/saidi-saifi-gis.png"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        <img
+                            src="../../assets/images/projects/saidi-saifi-gis.png"
+                            alt="GIS mapping of simulated distribution substations"
+                            loading="lazy">
+
+                    </a>
+
+                    <figcaption>
+                        GIS-based visualization of simulated substations
+                        in Pondokgede, Bekasi, with color-coded
+                        priority classifications.
+                        The mapped points do not represent actual PLN assets.
+                    </figcaption>
+
+                </figure>
+
+
+                <!-- 05. DETAILED DATA -->
+
+                <figure class="saidi-screenshot">
+
+                    <h3>05. Detailed Data &amp; Priority Ranking</h3>
+
+                    <a href="../../assets/images/projects/saidi-saifi-data.png"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        <img
+                            src="../../assets/images/projects/saidi-saifi-data.png"
+                            alt="Detailed reliability data and substation priority ranking"
+                            loading="lazy">
+
+                    </a>
+
+                    <figcaption>
+                        Detailed substation ranking, affected customers,
+                        outage duration, reliability index contributions,
+                        priority classifications, and CSV export functionality.
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+            <p class="muted small saidi-disclaimer">The screenshots show a simulation example, not verified operational performance of the PLN network.</p>
+</section>
+    <div class="detail-end">
+     <a class="btn btn-outline" href="../../index.html#projects">
+      Back to Portfolio
+      <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+       <path d="M5 12h14m-6-6 6 6-6 6">
+       </path>
+      </svg>
+     </a>
+     <div class="actions">
+      <a class="btn btn-primary" href="https://simulasi-saidi-saifi.streamlit.app" rel="noopener noreferrer" target="_blank">
+       Live Demo
+       <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+        <path d="M13 5h6v6m0-6-9 9m8-1v6H5V6h6">
+        </path>
+       </svg>
+      </a>
+      <a class="btn btn-outline" href="https://github.com/Rakad1/simulasi-saidi-saifi" rel="noopener noreferrer" target="_blank">
+       Source Code
+       <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+        <path d="M9 19c-4 1-4-2-6-2m12 5v-4a3 3 0 0 0-1-2c4-.5 6-2 6-6a5 5 0 0 0-1-4 5 5 0 0 0 0-4s-2 0-4 2a12 12 0 0 0-6 0C7 2 5 2 5 2a5 5 0 0 0 0 4 5 5 0 0 0-1 4c0 4 2 5.5 6 6a3 3 0 0 0-1 2v4">
+        </path>
+       </svg>
+      </a>
+     </div>
+    </div>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-main">
+    <a class="brand footer-logo" href="../../index.html#home">
+     RDK
+     <span>
+      .
+     </span>
+    </a>
+    <div class="footer-identity">
+     <strong>
+      Raka Dian Kurniawan
+     </strong>
+     <span>
+      Electrical Engineering Undergraduate · UNESA
+     </span>
+    </div>
+    <nav aria-label="Footer navigation">
+     <a href="../../index.html#home">
+      Home
+     </a>
+     <a href="../../index.html#projects">
+      Projects
+     </a>
+     <a href="../../index.html#articles">
+      Articles
+     </a>
+     <a href="../../index.html#contact">
+      Contact
+     </a>
+    </nav>
+    <a aria-label="Back to top" class="top-link" href="#top">
+     <svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+      <path d="M12 20V4m-6 6 6-6 6 6">
+      </path>
+     </svg>
+    </a>
+   </div>
+   <div class="container footer-bottom">
+    ©
+    <span id="current-year">
+     2026
+    </span>
+    Raka Dian Kurniawan. Personal Engineering Portfolio.
+   </div>
+  </footer>
+  <div class="notice" hidden="" id="notice" role="status">
+  </div>
+ </body>
+</html>

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+          content="Organizational experience of Raka Dian Kurniawan at IEEE Student Branch Universitas Negeri Surabaya.">
+
+    <meta name="theme-color" content="#115E67">
+
+    <title>IEEE SB UNESA | RDK Engineering Portfolio</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="../assets/images/backgrounds/favicon.svg">
+
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- GLOBAL CSS & JAVASCRIPT -->
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <script defer src="../assets/js/config.js"></script>
+    <script defer src="../assets/js/script.js"></script>
+
+
+    <style>
+        /* Organization page - Model A: Corporate Consistency */
+        .organization-page .detail-head { padding-block: 30px 38px; }
+        .organization-page .detail-body { max-width: 1100px; padding-block: 38px 56px; }
+        .organization-page .detail-block { margin-bottom: 44px; }
+        .organization-page .detail-block h2 { margin-bottom: 16px; }
+        .organization-page .detail-block p { line-height: 1.8; overflow-wrap: break-word; }
+
+        /* Header: same industrial corporate accent as Internship */
+        .organization-banner {
+            background: #f5f7f8;
+            border-left: 5px solid #115e67;
+            padding: 32px 36px;
+            margin-top: 24px;
+        }
+        .organization-banner .eyebrow { margin-bottom: 24px; }
+        .organization-identity { display: flex; align-items: center; gap: 32px; }
+        .organization-logo { flex: 0 0 140px; display: grid; place-items: center; }
+        .organization-logo[hidden] { display: none; }
+        .organization-logo img { width: 140px; height: 140px; object-fit: contain; }
+        .organization-identity-text { flex: 1; min-width: 0; }
+        .organization-identity h1 { font-size: clamp(30px, 4vw, 52px); line-height: 1.15; margin: 0 0 10px; }
+        .organization-unit { font-family: Manrope, sans-serif; font-size: clamp(22px, 3vw, 32px); font-weight: 750; color: #115e67; line-height: 1.35; margin-bottom: 12px; }
+        .organization-position { font-size: 17px; font-weight: 600; color: #0f172a; margin-bottom: 8px; }
+        .organization-banner .tags { border-top: 1px solid #dce4e6; padding-top: 22px; margin-top: 26px; gap: 8px; }
+
+        /* Responsibilities and activity cards */
+        .organization-roles, .organization-activities, .organization-gallery { display: grid; gap: 22px; margin-top: 24px; }
+        .organization-roles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .organization-activities, .organization-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .organization-card, .organization-photo-card { min-width: 0; background: #fff; border: 1px solid #e2e8ec; border-radius: 10px; box-shadow: 0 2px 8px #0f172a07; }
+        .organization-card { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 26px; }
+        .organization-card h3 { font-size: 19px; line-height: 1.4; }
+        .organization-card p { font-size: 14px; margin: 0; }
+        .organization-card p+p { margin-top: 0; }
+        .organization-card .tags { margin-top: auto; padding-top: 8px; }
+        .organization-card-icon { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 8px; background: #e7f1f1; color: #115e67; }
+        .organization-card-icon svg { width: 24px; height: 24px; }
+        .organization-card .activity-type { font-size: 11px; letter-spacing: .09em; font-weight: 700; color: #115e67; }
+        .organization-card .activity-location { font-weight: 650; color: #0f172a; }
+
+        /* Photos: preserve the original orientation */
+        .organization-photo-card { margin: 0; overflow: hidden; }
+        .organization-photo { width: 100%; aspect-ratio: 4 / 3; background: #edf2f3; overflow: hidden; }
+        .organization-photo a { display: block; width: 100%; height: 100%; cursor: zoom-in; }
+        .organization-photo img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; }
+        .organization-photo-placeholder { height: 100%; display: grid; place-content: center; justify-items: center; gap: 12px; color: #64748b; font-size: 13px; }
+        .organization-photo-placeholder svg { width: 42px; height: 42px; color: #87a5a8; }
+        .organization-photo-card figcaption { padding: 18px 20px 20px; }
+        .organization-photo-card h3 { font-size: 17px; line-height: 1.4; margin-bottom: 8px; }
+        .organization-photo-card figcaption p { font-size: 13px; color: #64748b; }
+
+        /* Skills */
+        .organization-skills { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin-top: 20px; }
+        .organization-skills li { background: #fff; border: 1px solid #e2e8ec; border-radius: 6px; padding: 10px 15px; font-size: 13px; color: #115e67; font-weight: 600; }
+
+        @media (max-width: 900px) {
+            .organization-banner { padding: 28px; }
+            .organization-identity { gap: 24px; }
+            .organization-logo { flex-basis: 110px; }
+            .organization-logo img { width: 110px; height: 110px; }
+            .organization-roles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .organization-roles .organization-card:last-child { grid-column: 1 / -1; }
+            .organization-card { padding: 22px; }
+        }
+        @media (max-width: 600px) {
+            .organization-page .detail-head { padding-block: 22px 28px; }
+            .organization-page .detail-body { padding-block: 24px 36px; }
+            .organization-page .detail-block { margin-bottom: 34px; }
+            .organization-banner { padding: 22px; border-left-width: 4px; }
+            .organization-identity { flex-direction: column; align-items: flex-start; gap: 18px; }
+            .organization-logo { flex-basis: auto; }
+            .organization-logo img { width: 85px; height: 85px; }
+            .organization-identity h1 { font-size: 30px; }
+            .organization-unit { font-size: 23px; }
+            .organization-position { font-size: 15px; }
+            .organization-banner .tags { padding-top: 18px; margin-top: 22px; }
+            .organization-roles, .organization-activities, .organization-gallery { grid-template-columns: 1fr; gap: 16px; }
+            .organization-card { padding: 20px; }
+            .organization-photo-card figcaption { padding: 16px; }
+        }
+    </style>
+</head>
+<body class="organization-page" data-root="../" id="top">
+    <a class="skip-link" href="#main-content">
+        Skip to content
+    </a>
+
+
+    <!-- =====================================
+         01. NAVIGATION BAR
+    ====================================== -->
+
+    <header class="site-header">
+
+        <div class="container navbar">
+
+            <a class="brand"
+               href="../index.html#home"
+               aria-label="RDK homepage">
+
+                RDK<span class="brand-mark">.</span>
+
+            </a>
+
+            <nav class="main-navigation"
+                 id="main-navigation"
+                 aria-label="Main navigation">
+
+                <a class="nav-link"
+                   href="../index.html#home">Home</a>
+
+                <a class="nav-link"
+                   href="../index.html#about">About</a>
+
+                <a class="nav-link"
+                   href="../index.html#experience">Experience</a>
+
+                <a class="nav-link active"
+                   aria-current="page"
+                   href="../index.html#organization">Organization</a>
+
+                <a class="nav-link"
+                   href="../index.html#projects">Projects</a>
+
+                <a class="nav-link"
+                   href="../index.html#articles">Articles</a>
+
+                <a class="nav-link"
+                   href="../index.html#contact">Contact</a>
+
+            </nav>
+
+            <a class="btn btn-primary btn-cv"
+               data-cv=""
+               href="../assets/documents/CV-Raka.pdf"
+               download>
+
+                <svg class="icon"
+                     aria-hidden="true"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+
+                </svg>
+
+                Download CV
+
+            </a>
+
+            <button type="button"
+                    class="menu-toggle"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="main-navigation">
+
+                <svg class="icon"
+                     aria-hidden="true"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round">
+
+                    <path d="M3 6h18M3 12h18M3 18h18"/>
+
+                </svg>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main id="main-content">
+        <!-- 01. Organization header -->
+        <section class="detail-head">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="../index.html">Home</a> /
+                    <a href="../index.html#organization">Organization</a> /
+                    <span>IEEE SB UNESA</span>
+                </div>
+                <div class="organization-banner">
+                    <p class="eyebrow">ORGANIZATIONAL EXPERIENCE</p>
+                    <div class="organization-identity">
+                        <div class="organization-logo" id="organization-logo" hidden>
+                            <img id="organization-ieee-logo" alt="IEEE Student Branch UNESA logo" width="140" height="140">
+                        </div>
+                        <div class="organization-identity-text">
+                            <h1>IEEE Student Branch</h1>
+                            <p class="organization-unit">Universitas Negeri Surabaya</p>
+                            <p class="organization-position">Staff Internal Operation</p>
+                            <p class="meta">May 2026 – Present · Surabaya, East Java, Indonesia</p>
+                        </div>
+                    </div>
+                    <ul class="tags">
+                        <li>Human Capital</li>
+                        <li>Internal Operations</li>
+                        <li>Logistics Support</li>
+                        <li>Cross-Department Support</li>
+                        <li>Event Support</li>
+                        <li>Educational Outreach</li>
+                        <li>Teamwork</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="container detail-body">
+            <!-- 02. Organization overview -->
+            <section class="detail-block">
+                <h2>Organization Overview</h2>
+                <p>IEEE Student Branch UNESA is a student engineering community at Universitas Negeri Surabaya. As Staff Internal Operation, I support organizational activities by preparing logistics and providing operational assistance to other departments under the direction of the Chairwoman.</p>
+                <p>Through this role and participation in outreach programs, I continue to develop teamwork, internal communication, and organizational responsibility.</p>
+            </section>
+
+            <!-- 03. Roles and responsibilities -->
+            <section class="detail-block">
+                <h2>Roles &amp; Responsibilities</h2>
+                <div class="organization-roles">
+                    <article class="organization-card">
+                        <div class="organization-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg></div>
+                        <h3>Logistics Support</h3>
+                        <p>Prepare and provide equipment, supplies, and logistical resources needed for organizational activities.</p>
+                    </article>
+                    <article class="organization-card">
+                        <div class="organization-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M2 21v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6M22 21v-2a6 6 0 0 0-5-6"/></svg></div>
+                        <h3>Cross-Department Support</h3>
+                        <p>Assist other departments by providing resources and operational support according to their activity needs.</p>
+                    </article>
+                    <article class="organization-card">
+                        <div class="organization-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1"/><path d="m8 13 3 3 5-6"/></svg></div>
+                        <h3>Internal Operations</h3>
+                        <p>Carry out assigned operational tasks and support activity preparation under the direction of the Chairwoman.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 04. Organizational activities -->
+            <section class="detail-block">
+                <h2>Organizational Activities</h2>
+                <div class="organization-activities">
+                    <article class="organization-card">
+                        <div class="organization-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg></div>
+                        <span class="activity-type">EDUCATIONAL OUTREACH</span>
+                        <h3>Build &amp; Code Camp: From Play to Pro</h3>
+                        <p class="activity-location">SMPN 1 Sedati Sidoarjo</p>
+                        <span class="meta">June 2026</span>
+                        <p>Participated in the Goes to School program, an introductory programming workshop featuring micro:bit, Microsoft MakeCode, learning sessions, and student project presentations.</p>
+                        <ul class="tags">
+                        <li>micro:bit</li>
+                        <li>Microsoft MakeCode</li>
+                        <li>Programming</li>
+                        <li>Educational Outreach</li>
+                    </ul>
+                    </article>
+                    <article class="organization-card">
+                        <div class="organization-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></svg></div>
+                        <span class="activity-type">ORGANIZATIONAL OUTREACH</span>
+                        <h3>Electrical Engineering Program Outreach</h3>
+                        <p class="activity-location">Universitas Negeri Surabaya</p>
+                        <p>Participated in an outreach activity to introduce IEEE Student Branch UNESA to undergraduate Electrical Engineering students.</p>
+                        <ul class="tags">
+                        <li>IEEE SB UNESA</li>
+                        <li>Student Engagement</li>
+                        <li>Communication</li>
+                        <li>Teamwork</li>
+                    </ul>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 05. Activity documentation -->
+            <section class="detail-block">
+                <h2>Activity Documentation</h2>
+                <p>Selected documentation of educational outreach and organizational activities at IEEE Student Branch UNESA.</p>
+                <div class="organization-gallery">
+                    <figure class="organization-photo-card">
+                        <div class="organization-photo" data-photo="../assets/images/organization/microbit-programming.jpg" data-alt="Micro:bit Programming"></div>
+                        <figcaption>
+                            <h3>Micro:bit Programming</h3>
+                            <p>Block-based programming using Microsoft MakeCode and micro:bit.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="organization-photo-card">
+                        <div class="organization-photo" data-photo="../assets/images/organization/student-presentation.jpg" data-alt="Student Project Presentation"></div>
+                        <figcaption>
+                            <h3>Student Project Presentation</h3>
+                            <p>Student presentations during the Build &amp; Code Camp program.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="organization-photo-card">
+                        <div class="organization-photo" data-photo="../assets/images/organization/programming-session.jpg" data-alt="Programming Learning Session"></div>
+                        <figcaption>
+                            <h3>Programming Learning Session</h3>
+                            <p>Introductory programming material and classroom learning.</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="organization-photo-card">
+                        <div class="organization-photo" data-photo="../assets/images/organization/ieee-outreach.jpg" data-alt="Electrical Engineering Program Outreach"></div>
+                        <figcaption>
+                            <h3>Electrical Engineering Program Outreach</h3>
+                            <p>Introducing IEEE Student Branch UNESA to undergraduate Electrical Engineering students.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <!-- 06. Skills acquired -->
+            <section class="detail-block">
+                <h2>Skills Acquired</h2>
+                <p>Interpersonal and organizational skills developed through internal operations and participation in outreach activities.</p>
+                <ul class="organization-skills">
+                        <li>Logistics Coordination</li>
+                        <li>Internal Communication</li>
+                        <li>Cross-Department Collaboration</li>
+                        <li>Teamwork</li>
+                        <li>Event Preparation</li>
+                        <li>Operational Support</li>
+                        <li>Organizational Responsibility</li>
+                        <li>Problem Solving</li>
+                    </ul>
+            </section>
+            <div class="detail-end">
+                <a class="btn btn-outline" href="../index.html#organization">
+                    <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+                    Back to Portfolio
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <a class="brand footer-logo"
+               href="../index.html#home">
+
+                RDK<span>.</span>
+
+            </a>
+
+            <div class="footer-identity">
+
+                <strong>Raka Dian Kurniawan</strong>
+
+                <span>
+
+                    Electrical Engineering Undergraduate · UNESA
+
+                </span>
+
+            </div>
+
+            <nav aria-label="Footer navigation">
+
+                <a href="../index.html#home">Home</a>
+
+                <a href="../index.html#projects">Projects</a>
+
+                <a href="../index.html#articles">Articles</a>
+
+                <a href="../index.html#contact">Contact</a>
+
+            </nav>
+
+            <a class="top-link"
+               href="#top"
+               aria-label="Back to top">
+
+                <svg class="icon"
+                     aria-hidden="true"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M12 20V4m-6 6 6-6 6 6"/>
+
+                </svg>
+
+            </a>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            &copy;
+            <span id="current-year">2026</span>
+
+            Raka Dian Kurniawan.
+            Personal Engineering Portfolio.
+
+        </div>
+
+    </footer>
+
+    <div class="notice"
+         id="notice"
+         role="status"
+         hidden>
+    </div>
+
+
+    <!-- 07. Configured IEEE logo and automatic photo gallery -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const logo = document.getElementById("organization-ieee-logo");
+            const logoBox = document.getElementById("organization-logo");
+            const logoPath = window.PORTFOLIO_CONFIG?.logos?.ieee;
+            if (logoPath) {
+                logo.onload = () => { logoBox.hidden = false; };
+                logo.onerror = () => { logoBox.hidden = true; };
+                logo.src = new URL(logoPath, new URL("../", document.baseURI)).href;
+            }
+
+            document.querySelectorAll(".organization-photo").forEach(function (container) {
+                const photoPath = container.dataset.photo;
+                const photoAlt = container.dataset.alt;
+                container.innerHTML = `<div class="organization-photo-placeholder">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="3"/>
+                        <circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/>
+                    </svg><span>Documentation Photo</span></div>`;
+                const image = new Image();
+                image.alt = photoAlt;
+                image.decoding = "async";
+                image.onload = function () {
+                    const link = document.createElement("a");
+                    link.href = photoPath;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    link.setAttribute("aria-label", "View full-size photo: " + photoAlt);
+                    link.appendChild(image);
+                    container.replaceChildren(link);
+                };
+                image.onerror = function () { console.warn("Documentation photo not found:", photoPath); };
+                image.src = photoPath;
+            });
+        });
+    </script>
+</body>
+</html>

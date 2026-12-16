@@ -1,0 +1,1817 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+          content="Power Distribution System internship experience of Raka Dian Kurniawan at PT PLN (Persero) UP3 Pondok Gede.">
+
+    <meta name="theme-color" content="#115E67">
+
+    <title>Internship at PLN | RDK Engineering Portfolio</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="../assets/images/backgrounds/favicon.svg">
+
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- GLOBAL CSS & JAVASCRIPT -->
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <script defer src="../assets/js/config.js"></script>
+    <script defer src="../assets/js/script.js"></script>
+
+
+    <!-- =====================================
+         INTERNSHIP PAGE - CUSTOM STYLES
+    ====================================== -->
+
+    <style>
+
+        .internship-page {
+            --internship-primary: #115e67;
+            --internship-heading: #0f172a;
+            --internship-text: #334155;
+            --internship-muted: #64748b;
+            --internship-border: #e2e8ec;
+            --internship-soft: #e7f1f1;
+        }
+
+        .internship-page .detail-head {
+            padding-block: 30px 38px;
+        }
+
+        .internship-page .detail-title-row h1 {
+            margin-bottom: 8px;
+        }
+
+        .internship-unit {
+            color: var(--internship-primary);
+            font-size: clamp(22px, 3vw, 32px);
+            font-weight: 750;
+            margin-bottom: 14px;
+        }
+
+        .internship-position {
+            font-size: 17px;
+            font-weight: 600;
+            color: var(--internship-heading);
+            margin-bottom: 6px;
+        }
+
+        .internship-header-tags {
+            margin-top: 20px;
+        }
+
+        .internship-page .detail-body {
+            max-width: 1100px;
+            padding-block: 38px 56px;
+        }
+
+        .internship-page .detail-block {
+            margin-bottom: 44px;
+        }
+
+        .internship-page .detail-block h2 {
+            margin-bottom: 16px;
+        }
+
+        .internship-page .detail-block p {
+            line-height: 1.8;
+            overflow-wrap: break-word;
+        }
+
+        .internship-page .detail-block > p + p {
+            margin-top: 12px;
+        }
+
+
+        /* =====================================
+           INTERNSHIP OVERVIEW
+        ====================================== */
+
+        .internship-stats {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            margin-top: 26px;
+        }
+
+        .internship-stat {
+            background: #ffffff;
+            border: 1px solid var(--internship-border);
+            border-left: 4px solid var(--internship-primary);
+            border-radius: 10px;
+            padding: 28px;
+        }
+
+        .internship-stat strong {
+            display: block;
+            font-family: "Manrope", sans-serif;
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--internship-primary);
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+
+        .internship-stat span {
+            font-size: 14px;
+            color: var(--internship-muted);
+        }
+
+
+        /* =====================================
+           TECHNICAL EXPERIENCE
+        ====================================== */
+
+        .internship-experience-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+            margin-top: 24px;
+        }
+
+        .internship-experience-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 14px;
+            min-width: 0;
+            background: #ffffff;
+            border: 1px solid var(--internship-border);
+            border-radius: 10px;
+            padding: 26px;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.025);
+
+            transition:
+                border-color 0.2s ease,
+                box-shadow 0.2s ease;
+        }
+
+        .internship-experience-card:hover {
+            border-color: #9cbfc2;
+            box-shadow: 0 5px 18px rgba(15, 23, 42, 0.055);
+        }
+
+        .internship-card-icon {
+            width: 46px;
+            height: 46px;
+            display: grid;
+            place-items: center;
+            background: var(--internship-soft);
+            color: var(--internship-primary);
+            border-radius: 8px;
+        }
+
+        .internship-card-icon svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .internship-experience-card h3 {
+            font-size: 19px;
+            line-height: 1.4;
+            color: var(--internship-heading);
+            margin: 0;
+        }
+
+        .internship-experience-card p {
+            font-size: 14px;
+            color: var(--internship-text);
+            margin: 0;
+        }
+
+        .internship-experience-card .tags {
+            margin-top: auto;
+            padding-top: 8px;
+        }
+
+
+        /* =====================================
+           EQUIPMENT & INSTRUMENTS
+        ====================================== */
+
+        .internship-equipment {
+            background: #ffffff;
+            border: 1px solid var(--internship-border);
+            border-radius: 10px;
+            padding: 26px;
+        }
+
+        .internship-equipment .tags {
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .internship-equipment .tags li {
+            padding: 9px 13px;
+            font-size: 13px;
+        }
+
+
+        /* =====================================
+           FIELD DOCUMENTATION
+        ====================================== */
+
+        .internship-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 22px;
+            margin-top: 26px;
+        }
+
+        .internship-photo-card {
+            min-width: 0;
+            margin: 0;
+            background: #ffffff;
+            border: 1px solid var(--internship-border);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: box-shadow 0.2s ease;
+        }
+
+        .internship-photo-card:hover {
+            box-shadow: 0 5px 18px rgba(15, 23, 42, 0.07);
+        }
+
+
+        /* Uniform photo container */
+
+        .internship-photo {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            background: #edf2f3;
+            overflow: hidden;
+        }
+
+
+        /* Automatic placeholder */
+
+        .internship-photo-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            color: var(--internship-muted);
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .internship-photo-placeholder svg {
+            width: 42px;
+            height: 42px;
+            color: #87a5a8;
+        }
+
+
+        /* Clickable documentation photo */
+
+        .internship-photo a {
+            display: block;
+            width: 100%;
+            height: 100%;
+            cursor: zoom-in;
+        }
+
+
+        /* Portrait and landscape compatibility */
+
+        .internship-photo img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            max-height: none;
+            aspect-ratio: auto;
+            object-fit: contain;
+            object-position: center;
+            background: #edf2f3;
+        }
+
+        .internship-photo a:hover img {
+            transform: none;
+        }
+
+        .internship-photo-card figcaption {
+            padding: 18px 20px 20px;
+        }
+
+        .internship-photo-card h3 {
+            font-size: 16px;
+            margin: 0 0 8px;
+            line-height: 1.5;
+            color: var(--internship-heading);
+        }
+
+        .internship-photo-card figcaption p {
+            font-size: 13px;
+            color: var(--internship-muted);
+            line-height: 1.7;
+            margin: 0;
+        }
+
+
+        /* Center the seventh photo on desktop */
+
+        @media (min-width: 901px) {
+
+            .internship-gallery
+            .internship-photo-card:last-child:nth-child(3n + 1) {
+                grid-column: 2;
+            }
+
+        }
+
+
+        /* =====================================
+           INTERNSHIP ENGINEERING PROJECT
+        ====================================== */
+
+        .internship-project-card {
+            background: #ffffff;
+            border: 1px solid var(--internship-border);
+            border-left: 4px solid var(--internship-primary);
+            border-radius: 10px;
+            padding: 30px;
+        }
+
+        .internship-project-card h3 {
+            font-size: 25px;
+            margin-top: 14px;
+            margin-bottom: 14px;
+            color: var(--internship-heading);
+        }
+
+        .internship-project-card .tags {
+            margin-top: 20px;
+        }
+
+        .internship-project-card .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+
+        /* =====================================
+           SKILLS ACQUIRED
+        ====================================== */
+
+        .internship-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .internship-skills li {
+            background: #ffffff;
+            border: 1px solid var(--internship-border);
+            border-radius: 6px;
+            padding: 10px 15px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--internship-primary);
+        }
+
+
+        /* =====================================
+           RESPONSIVE TABLET
+        ====================================== */
+
+        @media (max-width: 900px) {
+
+            .internship-gallery {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .internship-experience-card {
+                padding: 22px;
+            }
+
+        }
+
+
+        /* =====================================
+           RESPONSIVE MOBILE
+        ====================================== */
+
+        @media (max-width: 600px) {
+
+            .internship-page .detail-head {
+                padding-block: 22px 28px;
+            }
+
+            .internship-page .detail-body {
+                padding-block: 24px 36px;
+            }
+
+            .internship-page .detail-block {
+                margin-bottom: 34px;
+            }
+
+            .internship-stats {
+                gap: 12px;
+            }
+
+            .internship-stat {
+                padding: 18px 14px;
+            }
+
+            .internship-stat strong {
+                font-size: 28px;
+            }
+
+            .internship-stat span {
+                font-size: 12px;
+            }
+
+            .internship-experience-grid,
+            .internship-gallery {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .internship-experience-card,
+            .internship-equipment,
+            .internship-project-card {
+                padding: 20px;
+            }
+
+            .internship-project-card h3 {
+                font-size: 22px;
+            }
+
+            .internship-project-card .btn {
+                width: 100%;
+                white-space: normal;
+            }
+
+            .internship-photo-card figcaption {
+                padding: 16px;
+            }
+
+        }
+
+        /* Balance the technical experience grid */
+
+        .internship-experience-grid
+        .internship-experience-card:last-child:nth-child(odd) {
+            grid-column: 1 / -1;
+        }
+
+        /* =====================================
+        INDUSTRIAL CORPORATE ACCENT - MODEL D
+        ====================================== */
+
+        .internship-company-banner {
+            background: #f5f7f8;
+            border-left: 5px solid #115e67;
+            padding: 32px 36px;
+            margin-top: 24px;
+        }
+
+        .internship-company-banner .eyebrow {
+            margin-bottom: 24px;
+        }
+
+
+        /* Company identity layout */
+
+        .internship-company-header {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+
+        /* PLN logo */
+
+        .internship-company-logo {
+            flex: 0 0 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .internship-company-logo img {
+            width: 140px;
+            height: 140px;
+            object-fit: contain;
+            object-position: center;
+        }
+
+        .internship-company-logo img[hidden] {
+            display: none;
+        }
+
+        .internship-company-logo:has(img[hidden]) {
+            display: none;
+        }
+
+
+        /* Company information */
+
+        .internship-company-text {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .internship-company-text h1 {
+            font-family: "Manrope", sans-serif;
+            font-size: clamp(30px, 4vw, 52px);
+            font-weight: 800;
+            line-height: 1.15;
+            color: #0f172a;
+            margin: 0 0 10px;
+        }
+
+        .internship-company-text .internship-unit {
+            font-size: clamp(22px, 3vw, 32px);
+            font-weight: 750;
+            color: #115e67;
+            margin-bottom: 12px;
+        }
+
+        .internship-company-text .internship-position {
+            font-size: 17px;
+            font-weight: 600;
+            color: #0f172a;
+            margin-bottom: 8px;
+        }
+
+
+        /* Header keywords */
+
+        .internship-company-banner .internship-header-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            border-top: 1px solid #dce4e6;
+            padding-top: 22px;
+            margin-top: 26px;
+        }
+
+
+        /* Responsive tablet */
+
+        @media (max-width: 900px) {
+
+            .internship-company-banner {
+                padding: 28px;
+            }
+
+            .internship-company-header {
+                gap: 24px;
+            }
+
+            .internship-company-logo {
+                flex-basis: 100px;
+            }
+
+            .internship-company-logo img {
+                width: 90px;
+                height: 90px;
+            }
+
+        }
+
+
+        /* Responsive mobile */
+
+        @media (max-width: 600px) {
+
+            .internship-company-banner {
+                padding: 22px;
+                border-left-width: 4px;
+            }
+
+            .internship-company-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+
+            .internship-company-logo {
+                flex-basis: auto;
+            }
+
+            .internship-company-logo img {
+                width: 75px;
+                height: 75px;
+            }
+
+            .internship-company-text h1 {
+                font-size: 30px;
+            }
+
+            .internship-company-text .internship-unit {
+                font-size: 23px;
+                margin-bottom: 16px;
+            }
+
+            .internship-company-text .internship-position {
+                font-size: 15px;
+            }
+
+            .internship-company-banner .internship-header-tags {
+                padding-top: 18px;
+                margin-top: 22px;
+            }
+
+        }
+
+
+    </style>
+
+</head>
+
+
+<body class="internship-page" data-root="../" id="top">
+
+    <a class="skip-link" href="#main-content">
+        Skip to content
+    </a>
+
+
+    <!-- =====================================
+         01. NAVIGATION BAR
+    ====================================== -->
+
+    <header class="site-header">
+
+        <div class="container navbar">
+
+            <a class="brand"
+               href="../index.html#home"
+               aria-label="RDK homepage">
+
+                RDK<span class="brand-mark">.</span>
+
+            </a>
+
+            <nav class="main-navigation"
+                 id="main-navigation"
+                 aria-label="Main navigation">
+
+                <a class="nav-link"
+                   href="../index.html#home">Home</a>
+
+                <a class="nav-link"
+                   href="../index.html#about">About</a>
+
+                <a class="nav-link active"
+                   href="../index.html#experience"
+                   aria-current="page">Experience</a>
+
+                <a class="nav-link"
+                   href="../index.html#organization">Organization</a>
+
+                <a class="nav-link"
+                   href="../index.html#projects">Projects</a>
+
+                <a class="nav-link"
+                   href="../index.html#articles">Articles</a>
+
+                <a class="nav-link"
+                   href="../index.html#contact">Contact</a>
+
+            </nav>
+
+            <a class="btn btn-primary btn-cv"
+               data-cv=""
+               href="../assets/documents/CV-Raka.pdf"
+               download>
+
+                <svg class="icon"
+                     aria-hidden="true"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+
+                </svg>
+
+                Download CV
+
+            </a>
+
+            <button type="button"
+                    class="menu-toggle"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="main-navigation">
+
+                <svg class="icon"
+                     aria-hidden="true"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round">
+
+                    <path d="M3 6h18M3 12h18M3 18h18"/>
+
+                </svg>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main id="main-content">
+
+
+        <!-- =====================================
+            02. INTERNSHIP HEADER
+        ====================================== -->
+
+        <section class="detail-head">
+
+            <div class="container">
+
+                <div class="breadcrumb">
+
+                    <a href="../index.html">Home</a>
+
+                    /
+
+                    <a href="../index.html#experience">Experience</a>
+
+                    /
+
+                    <span>PLN Internship</span>
+
+                </div>
+
+                <div class="internship-company-banner">
+
+                    <p class="eyebrow">
+                        INTERNSHIP EXPERIENCE
+                    </p>
+
+                    <div class="internship-company-header">
+
+                        <!-- PLN LOGO -->
+
+                        <div class="internship-company-logo">
+
+                            <img id="internship-pln-logo"
+                                alt="PT PLN (Persero) Logo"
+                                hidden>
+
+                        </div>
+
+                        <!-- COMPANY INFORMATION -->
+
+                        <div class="internship-company-text">
+
+                            <h1>PT PLN (Persero)</h1>
+
+                            <p class="internship-unit">
+                                UP3 Pondok Gede
+                            </p>
+
+                            <p class="internship-position">
+                                Power Distribution System Intern
+                            </p>
+
+                            <p class="meta">
+                                22 June – 22 August 2026 ·
+                                Bekasi, West Java, Indonesia
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- HEADER KEYWORDS -->
+
+                    <ul class="tags internship-header-tags">
+
+                        <li>Power Distribution</li>
+
+                        <li>Substation Maintenance</li>
+
+                        <li>Substation Inspection</li>
+
+                        <li>Low-Voltage Network Inspection</li>
+
+                        <li>Transformer Testing</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <div class="container detail-body">
+
+
+            <!-- =====================================
+                 03. INTERNSHIP OVERVIEW
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Internship Overview</h2>
+
+                <p>
+
+                    During my internship at PT PLN (Persero)
+                    UP3 Pondok Gede, I gained practical
+                    engineering experience in electrical
+                    power distribution systems, with a focus
+                    on distribution substation maintenance,
+                    substation inspection, and low-voltage
+                    network inspection.
+
+                </p>
+
+                <p>
+
+                    Working alongside PLN technical teams
+                    provided opportunities to connect
+                    electrical engineering theory with field
+                    activities, equipment testing, technical
+                    inspections, maintenance, and occupational
+                    safety practices.
+
+                </p>
+
+                <div class="internship-stats">
+
+                    <article class="internship-stat">
+
+                        <strong>20 kV</strong>
+
+                        <span>Distribution System</span>
+
+                    </article>
+
+                    <article class="internship-stat">
+
+                        <strong>2 Months</strong>
+
+                        <span>Internship Duration</span>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- =====================================
+                 04. TECHNICAL EXPERIENCE
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Technical Experience</h2>
+
+                <p>
+
+                    Selected technical activities and learning
+                    experiences in electrical distribution
+                    operations, equipment testing, field
+                    inspection, and maintenance.
+
+                </p>
+
+                <div class="internship-experience-grid">
+
+
+                    <!-- SUBSTATION MAINTENANCE -->
+
+                    <article class="internship-experience-card">
+
+                        <div class="internship-card-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                 aria-hidden="true"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+
+                                <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18a2.1 2.1 0 0 0 3 3l6.3-6.3a4 4 0 0 0 5.4-5.4L15 12l-3-3 2.7-2.7z"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Distribution Substation Maintenance</h3>
+
+                        <p>
+
+                            Participated in distribution substation maintenance
+                            activities alongside PLN technical teams, including
+                            transformer oil leakage inspection, bushing and
+                            packing seal replacement, secondary cable upgrades,
+                            grounding system repairs, and medium-voltage
+                            switchgear replacement and maintenance.
+
+                        </p>
+
+                        <ul class="tags">
+
+                            <li>Transformer Maintenance</li>
+                            <li>Switchgear Maintenance</li>
+                            <li>Secondary Cable</li>
+                            <li>Grounding</li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- SUBSTATION INSPECTION -->
+
+                    <article class="internship-experience-card">
+
+                        <div class="internship-card-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                 aria-hidden="true"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+
+                                <rect x="5" y="4"
+                                      width="14" height="17" rx="2"/>
+
+                                <rect x="9" y="2"
+                                      width="6" height="4" rx="1"/>
+
+                                <path d="m8 13 3 3 5-6"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Distribution Substation Inspection</h3>
+
+                        <p>
+
+                            Participated in inspections of concrete,
+                            stacked, pole-mounted, and RMU-equipped
+                            distribution substations.
+
+                            Activities included equipment condition
+                            assessment, thermal inspection,
+                            grounding measurements, phase sequence
+                            verification, and partial discharge
+                            screening.
+
+                        </p>
+
+                        <ul class="tags">
+
+                            <li>Substation Inspection</li>
+
+                            <li>Thermal Inspection</li>
+
+                            <li>Partial Discharge</li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- LOW-VOLTAGE NETWORK INSPECTION -->
+
+                    <article class="internship-experience-card">
+
+                        <div class="internship-card-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                 aria-hidden="true"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+
+                                <path d="M6 21V3m12 18V3M2 7h8m4 0h8M6 7q6 8 12 0M3 21h6m6 0h6"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Low-Voltage Network Inspection</h3>
+
+                        <p>
+
+                            Participated in low-voltage distribution network
+                            inspections, focusing on cable insulation condition,
+                            conductor size, pole alignment, cable sag,
+                            and end-of-line voltage measurements.
+
+                        </p>
+
+                        <ul class="tags">
+
+                            <li>Low-Voltage Network</li>
+
+                            <li>Cable Inspection</li>
+
+                            <li>Voltage Measurement</li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- TRANSFORMER TESTING -->
+
+                    <article class="internship-experience-card">
+
+                        <div class="internship-card-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                 aria-hidden="true"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+
+                                <path d="M4 19a10 10 0 1 1 16 0H4zm8-5 5-5"/>
+
+                                <circle cx="12" cy="14" r="1"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Transformer Testing</h3>
+
+                        <p>
+
+                            Performed electrical testing on a 400 kVA
+                            distribution transformer using an analog insulation
+                            resistance tester (Megger), covering MV-MV and
+                            LV-LV continuity checks, as well as MV-LV,
+                            MV-Ground, and LV-Ground insulation resistance
+                            measurements.
+
+                        </p>
+
+                        <p>
+
+                            Conducted transformer turns ratio (TTR) testing
+                            using a DTR 8510 digital transformer ratiometer
+                            to measure the winding turns ratio and verify
+                            its conformity with the expected ratio across
+                            tap changer positions.
+
+                        </p>
+
+                        <ul class="tags">
+
+                            <li>Analog Megger</li>
+
+                            <li>DTR 8510</li>
+
+                            <li>Insulation Resistance</li>
+
+                            <li>Transformer Ratio</li>
+
+                        </ul>
+
+                    </article>
+
+
+                    <!-- POWER DISTRIBUTION SYSTEM -->
+
+                    <article class="internship-experience-card">
+
+                        <div class="internship-card-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                 aria-hidden="true"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+
+                                <path d="m13 2-9 12h7l-1 8 10-12h-7z"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Power Distribution System</h3>
+
+                        <p>
+
+                            Studied 20 kV distribution networks,
+                            single-line diagrams, spindle
+                            configurations, and medium-voltage
+                            fault identification.
+
+                        </p>
+
+                        <p>
+
+                            Participated in phase identification
+                            activities using the SPI-III
+                            System Phase Identifier.
+
+                        </p>
+
+                        <ul class="tags">
+
+                            <li>20 kV Distribution</li>
+
+                            <li>SLD</li>
+
+                            <li>SPI-III</li>
+
+                            <li>Phase Identification</li>
+
+                        </ul>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- =====================================
+                 05. EQUIPMENT & INSTRUMENTS
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Equipment &amp; Instruments</h2>
+
+                <div class="internship-equipment">
+
+                    <p>
+
+                        Electrical testing, measurement, and
+                        inspection equipment encountered
+                        through hands-on activities and
+                        field observations during the internship.
+
+                    </p>
+
+                    <ul class="tags">
+
+                        <li>Analog Megger (5 kV / 200 GΩ)</li>
+
+                        <li>DTR 8510 Digital Transformer Ratiometer</li>
+
+                        <li>SPI-III (System Phase Identifier)</li>
+
+                        <li>FLIR Thermal Imaging Camera</li>
+
+                        <li>Clamp Earth Tester</li>
+
+                        <li>UltraTEV</li>
+
+                        <li>Clamp Meter</li>
+
+                        <li>Sanwa KS1 Phase Detector</li>
+
+                    </ul>
+
+                </div>
+
+            </section>
+
+
+            <!-- =====================================
+                 06. FIELD DOCUMENTATION
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Field Documentation</h2>
+
+                <p>
+
+                    Selected documentation of electrical
+                    distribution maintenance, field inspections,
+                    testing activities, and measurement equipment
+                    during my internship at PT PLN (Persero)
+                    UP3 Pondok Gede.
+
+                </p>
+
+                <div class="internship-gallery">
+
+
+                    <!-- PHOTO 1: REVISI GARDU -->
+
+                    <figure class="internship-photo-card">
+
+                        <div class="internship-photo"
+                             data-photo="../assets/images/internship/substation-maintenance.jpeg"
+                             data-alt="PLN technical team performing distribution substation maintenance">
+                        </div>
+
+                        <figcaption>
+
+                            <h3>Substation Maintenance</h3>
+
+                            <p>
+
+                                Field documentation of pole-mounted
+                                distribution transformer maintenance
+                                by the technical team.
+
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- PHOTO 2: INSPEKSI GARDU -->
+
+                    <figure class="internship-photo-card">
+
+                        <div class="internship-photo"
+                             data-photo="../assets/images/internship/substation-inspection.jpeg"
+                             data-alt="Phase sequence verification on a low-voltage distribution panel using a Sanwa KS1 Phase Detector">
+                        </div>
+
+                        <figcaption>
+
+                            <h3>Substation Inspection</h3>
+
+                            <p>
+
+                                Phase sequence verification on
+                                a low-voltage distribution panel
+                                using a Sanwa KS1 Phase Detector.
+
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- PHOTO 3: INSPEKSI JTR -->
+
+                    <figure class="internship-photo-card">
+
+                        <div class="internship-photo"
+                             data-photo="../assets/images/internship/lv-network-inspection.jpeg"
+                             data-alt="Field inspection of low-voltage distribution network cables and poles">
+                        </div>
+
+                        <figcaption>
+
+                            <h3>Low-Voltage Network Inspection</h3>
+
+                            <p>
+
+                                Field inspection of low-voltage
+                                distribution cables and poles
+                                (Jaringan Tegangan Rendah — JTR).
+
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- PHOTO 4: ANALOG MEGGER -->
+
+                    <figure class="internship-photo-card">
+
+                        <div class="internship-photo"
+                             data-photo="../assets/images/internship/insulation-resistance-testing.jpeg"
+                             data-alt="Distribution transformer insulation resistance testing using a Kyoritsu analog Megger">
+                        </div>
+
+                        <figcaption>
+
+                            <h3>Insulation Resistance Testing</h3>
+
+                            <p>
+
+                                Insulation resistance testing on
+                                a 400 kVA distribution transformer
+                                using a 5 kV Kyoritsu analog Megger.
+
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- PHOTO 5: DTR 8510 -->
+
+                    <figure class="internship-photo-card">
+
+                        <div class="internship-photo"
+                             data-photo="../assets/images/internship/transformer-testing.jpeg"
+                             data-alt="Transformer winding ratio testing using a DTR 8510 digital transformer ratiometer">
+                        </div>
+
+                        <figcaption>
+
+                            <h3>Transformer Ratio Testing</h3>
+
+                            <p>
+
+                                Transformer winding ratio
+                                measurements using a DTR 8510
+                                digital transformer ratiometer.
+
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- PHOTO 6: SPI-III -->
+
+                    <figure class="internship-photo-card">
+
+                        <div class="internship-photo"
+                             data-photo="../assets/images/internship/phase-identification.jpeg"
+                             data-alt="SPI-III System Phase Identifier measurement equipment">
+                        </div>
+
+                        <figcaption>
+
+                            <h3>Phase Identification</h3>
+
+                            <p>
+
+                                SPI-III System Phase Identifier
+                                equipment used for medium-voltage
+                                phase identification activities.
+
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+
+                    <!-- PHOTO 7: THERMAL INSPECTION -->
+
+                    <figure class="internship-photo-card">
+
+                        <div class="internship-photo"
+                             data-photo="../assets/images/internship/thermal-inspection.jpeg"
+                             data-alt="Thermal inspection of a low-voltage distribution panel using a FLIR thermal imaging camera">
+                        </div>
+
+                        <figcaption>
+
+                            <h3>Thermal Inspection</h3>
+
+                            <p>
+
+                                Temperature distribution assessment
+                                of electrical distribution equipment
+                                using a FLIR thermal imaging camera.
+
+                            </p>
+
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </section>
+
+
+            <!-- =====================================
+                 07. INTERNSHIP ENGINEERING PROJECT
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Internship Engineering Project</h2>
+
+                <article class="internship-project-card">
+
+                    <span class="label">
+
+                        FLAGSHIP PROJECT
+
+                    </span>
+
+                    <h3>
+
+                        SAIDI &amp; SAIFI Reliability Simulation
+
+                    </h3>
+
+                    <p>
+
+                        Developed a web-based distribution
+                        reliability simulation prototype
+                        using Python and Streamlit.
+
+                        The project focuses on the analysis
+                        and visualization of SAIDI and SAIFI
+                        reliability indices, combining
+                        electrical power distribution concepts
+                        with practical software development.
+
+                    </p>
+
+                    <ul class="tags">
+
+                        <li>Python</li>
+
+                        <li>Streamlit</li>
+
+                        <li>SAIDI</li>
+
+                        <li>SAIFI</li>
+
+                        <li>Reliability Analysis</li>
+
+                    </ul>
+
+                    <div class="actions">
+
+                        <a class="btn btn-primary"
+                           href="projects/saidi-saifi.html">
+
+                            Explore Case Study
+
+                            <svg class="icon"
+                                 aria-hidden="true"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+
+                                <path d="M5 12h14m-6-6 6 6-6 6"/>
+
+                            </svg>
+
+                        </a>
+
+                        <a class="btn btn-outline"
+                           href="https://simulasi-saidi-saifi.streamlit.app/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            Live Application
+
+                            <svg class="icon"
+                                 aria-hidden="true"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.7"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+
+                                <path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6"/>
+
+                            </svg>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- =====================================
+                 08. SKILLS ACQUIRED
+            ====================================== -->
+
+            <section class="detail-block">
+
+                <h2>Skills Acquired</h2>
+
+                <p>
+
+                    Technical knowledge and practical
+                    competencies developed through
+                    field activities, engineering
+                    observations, and project development.
+
+                </p>
+
+                <ul class="internship-skills">
+
+                    <li>Power Distribution Systems</li>
+
+                    <li>Distribution Substation Maintenance</li>
+
+                    <li>Substation Inspection</li>
+
+                    <li>Low-Voltage Network Inspection</li>
+
+                    <li>Transformer Testing</li>
+
+                    <li>Insulation Resistance Measurement</li>
+
+                    <li>Transformer Ratio Measurement</li>
+
+                    <li>Phase Identification</li>
+
+                    <li>Thermal Inspection</li>
+
+                    <li>Electrical Measurements</li>
+
+                    <li>Switchgear Maintenance</li>
+
+                    <li>Single-Line Diagram Interpretation</li>
+
+                    <li>Reliability Analysis</li>
+
+                    <li>Technical Documentation</li>
+
+                    <li>Occupational Health &amp; Safety</li>
+
+                    <li>Teamwork</li>
+
+                    <li>Engineering Problem Solving</li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- =====================================
+                 09. BACK TO PORTFOLIO
+            ====================================== -->
+
+            <div class="detail-end">
+
+                <a class="btn btn-outline"
+                   href="../index.html#experience">
+
+                    <svg class="icon"
+                         aria-hidden="true"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.7"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M19 12H5m6 6-6-6 6-6"/>
+
+                    </svg>
+
+                    Back to Portfolio
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================
+         10. FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <a class="brand footer-logo"
+               href="../index.html#home">
+
+                RDK<span>.</span>
+
+            </a>
+
+            <div class="footer-identity">
+
+                <strong>Raka Dian Kurniawan</strong>
+
+                <span>
+
+                    Electrical Engineering Undergraduate · UNESA
+
+                </span>
+
+            </div>
+
+            <nav aria-label="Footer navigation">
+
+                <a href="../index.html#home">Home</a>
+
+                <a href="../index.html#projects">Projects</a>
+
+                <a href="../index.html#articles">Articles</a>
+
+                <a href="../index.html#contact">Contact</a>
+
+            </nav>
+
+            <a class="top-link"
+               href="#top"
+               aria-label="Back to top">
+
+                <svg class="icon"
+                     aria-hidden="true"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.7"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M12 20V4m-6 6 6-6 6 6"/>
+
+                </svg>
+
+            </a>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            &copy;
+            <span id="current-year">2026</span>
+
+            Raka Dian Kurniawan.
+            Personal Engineering Portfolio.
+
+        </div>
+
+    </footer>
+
+    <div class="notice"
+         id="notice"
+         role="status"
+         hidden>
+    </div>
+
+
+    <!-- =====================================
+         11. AUTOMATIC PHOTO GALLERY
+    ====================================== -->
+
+    <script>
+
+        document.querySelectorAll(".internship-photo")
+            .forEach(function (container) {
+
+                const photoPath = container.dataset.photo;
+                const photoAlt = container.dataset.alt;
+
+                // Display a placeholder before loading the image.
+
+                container.innerHTML = `
+
+                    <div class="internship-photo-placeholder">
+
+                        <svg viewBox="0 0 24 24"
+                             aria-hidden="true"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.3"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <rect x="3" y="3"
+                                  width="18" height="18" rx="3"/>
+
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+
+                            <path d="m21 15-5-5L5 21"/>
+
+                        </svg>
+
+                        <span>Documentation Photo</span>
+
+                    </div>
+
+                `;
+
+                const image = new Image();
+
+                image.alt = photoAlt;
+                image.decoding = "async";
+
+
+                // Replace placeholder when the photo is available.
+
+                image.onload = function () {
+
+                    const link = document.createElement("a");
+
+                    link.href = photoPath;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+
+                    link.setAttribute(
+                        "aria-label",
+                        "View full-size photo: " + photoAlt
+                    );
+
+                    link.appendChild(image);
+
+                    container.replaceChildren(link);
+
+                };
+
+
+                // Keep placeholder if the photo cannot be loaded.
+
+                image.onerror = function () {
+
+                    console.warn(
+                        "Documentation photo not found:",
+                        photoPath
+                    );
+
+                };
+
+                image.src = photoPath;
+
+            });
+
+    </script>
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const logo = document.getElementById("internship-pln-logo");
+
+            const logoPath = window.PORTFOLIO_CONFIG?.logos?.pln;
+
+            if (!logo || !logoPath) return;
+
+            logo.onload = function () {
+                logo.hidden = false;
+            };
+
+            logo.onerror = function () {
+                logo.hidden = true;
+            };
+
+            logo.src = new URL(
+                logoPath,
+                new URL("../", document.baseURI)
+            ).href;
+
+        });
+
+    </script>
+
+</body>
+
+</html>
